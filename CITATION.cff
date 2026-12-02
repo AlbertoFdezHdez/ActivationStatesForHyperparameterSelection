@@ -1,8 +1,8 @@
-cff-version: 1.2.0
+cff-version: 1.2.1
 message: "If you use this package, please cite the article and this software release."
 title: "Reading Activation States for Early Hyperparameter Selection: reproducibility package"
-version: 1.2.0
-date-released: 2026-11-26
+version: 1.2.1
+date-released: 2026-12-02
 license: MIT
 repository-code: "https://github.com/AlbertoFdezHdez/ActivationStatesForHyperparameterSelection"
 type: software

@@ -73,6 +73,8 @@ def tables(o, u, rep, mech, grids, rl_grid, catalog):
     t3 = o['table3']
     rows = []
     for r in t3.itertuples():
+        if r.score.startswith('Eval. + ') and r.weight == 0:
+            continue   # a zero coefficient reproduces Evaluation; such controls are omitted from the table
         label = {'Eval. + G': 'Eval. + G', 'LC-PFN': 'LC-PFN'}.get(r.score, r.score)
         rows.append([label, '--' if pd.isna(r.weight) else frac(r.weight)] + pct(r._asdict()))
     T['tab:main-new'] = rows

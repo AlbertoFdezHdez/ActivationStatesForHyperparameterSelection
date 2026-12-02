@@ -1,7 +1,7 @@
 {
  "source": {
-  "file": "main.tex (Overleaf project, 2026-11-26)",
-  "sha256": "92b1f1af6453711c4584d10e488cadbed1b1bb686cb61deea72fc4bde34baa19"
+  "file": "main.tex (Overleaf project, 2026-12-02)",
+  "sha256": "51a488962e751072d413dfe30b63695bdf2083af1974d267e5a3a94ba37634e7"
  },
  "values": [
   {
@@ -12,7 +12,7 @@
   {
    "key": "abstract.mean_reduction",
    "published": "27.40",
-   "context": "of the candidate-objective range, by 27.40"
+   "context": "the rule reduces mean selection regret by 27.40"
   },
   {
    "key": "abstract.cvar25_reduction",
@@ -77,12 +77,12 @@
   {
    "key": "sec5.own_validation_cvar_E",
    "published": "17.66",
-   "context": "with \\acs{CVaR}$_{25}$ $17.66\\%$ versus $12.79\\%$"
+   "context": "(the average regret of the worst quarter of decisions, defined below) $17.66\\%$ versus $12.79\\%$"
   },
   {
    "key": "sec5.own_validation_cvar_G",
    "published": "12.79",
-   "context": "with \\acs{CVaR}$_{25}$ $17.66\\%$ versus $12.79\\%$"
+   "context": "(the average regret of the worst quarter of decisions, defined below) $17.66\\%$ versus $12.79\\%$"
   },
   {
    "key": "sec5.mech_median_relu",
@@ -687,17 +687,17 @@
   {
    "key": "theory.G0_005_005",
    "published": "0.05",
-   "context": "therefore give $0.05$, $0.30$ and $0.50$"
+   "context": "therefore give $G_0=0.05$, $0.30$ and $0.50$"
   },
   {
    "key": "theory.G0_01_09",
    "published": "0.30",
-   "context": "therefore give $0.05$, $0.30$ and $0.50$"
+   "context": "therefore give $G_0=0.05$, $0.30$ and $0.50$"
   },
   {
    "key": "theory.G0_05_05",
    "published": "0.50",
-   "context": "therefore give $0.05$, $0.30$ and $0.50$"
+   "context": "therefore give $G_0=0.05$, $0.30$ and $0.50$"
   },
   {
    "key": "theory.relu_output_before",
@@ -842,12 +842,12 @@
   {
    "key": "abstract.mean_E",
    "published": "3.91",
-   "context": "reduces mean selection regret from 3.91\\% to 2.84\\% of the candidate-objective range"
+   "context": "by 27.40\\%, from 3.91\\% to 2.84\\% of the candidate-objective range"
   },
   {
    "key": "abstract.mean_G",
    "published": "2.84",
-   "context": "reduces mean selection regret from 3.91\\% to 2.84\\% of the candidate-objective range"
+   "context": "by 27.40\\%, from 3.91\\% to 2.84\\% of the candidate-objective range"
   },
   {
    "key": "sec4.median_norm_E",

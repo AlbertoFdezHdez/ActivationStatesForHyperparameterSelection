@@ -1,7 +1,7 @@
 {
  "source": {
-  "file": "main.tex (Overleaf project, 2026-11-26)",
-  "sha256": "92b1f1af6453711c4584d10e488cadbed1b1bb686cb61deea72fc4bde34baa19"
+  "file": "main.tex (Overleaf project, 2026-12-02)",
+  "sha256": "51a488962e751072d413dfe30b63695bdf2083af1974d267e5a3a94ba37634e7"
  },
  "tables": {
   "tab:mechanism-new": [
@@ -35,14 +35,6 @@
     "\\textbf{2.84}",
     "\\textbf{10.94}",
     "\\textbf{31.27}",
-    "\\textbf{69.30}"
-   ],
-   [
-    "Eval. + Grad norm",
-    "$0$",
-    "3.91",
-    "15.09",
-    "41.89",
     "\\textbf{69.30}"
    ],
    [
